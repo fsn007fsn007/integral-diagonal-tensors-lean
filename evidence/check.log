@@ -1,0 +1,22 @@
+'IDT.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.main_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.local_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.exists_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.sufficiency_of_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.sharp_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.sharp_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IDT.Witness.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+@IDT.main : ∀ {d m r : ℕ},
+  3 ≤ d →
+    2 ≤ r →
+      (d - 1) * (r - 1) + 1 ≤ m →
+        ∀ (a : Fin m → ℤ) (b : Fin r → ℤ),
+          (∀ (j : Fin m), a j ≠ 0) → (∀ (i : Fin r), b i ≠ 0) → (IDT.Restricts ℤ d m r a b ↔ IDT.ValCond a b)
+@IDT.main_sharp : ∀ {d r : ℕ},
+  3 ≤ d →
+    2 ≤ r →
+      ∃ a b,
+        (∀ (j : Fin ((d - 1) * (r - 1))), a j ≠ 0) ∧
+          (∀ (i : Fin r), b i ≠ 0) ∧ IDT.ValCond a b ∧ ¬IDT.Restricts ℤ d ((d - 1) * (r - 1)) r a b

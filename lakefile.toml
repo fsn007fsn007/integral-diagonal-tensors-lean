@@ -1,0 +1,18 @@
+name = "idt"
+version = "1.0.0"
+keywords = ["math"]
+defaultTargets = ["IDT"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.38.0-rc1"
+
+[[lean_lib]]
+name = "IDT"

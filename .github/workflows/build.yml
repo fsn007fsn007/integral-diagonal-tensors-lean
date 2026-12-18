@@ -1,0 +1,14 @@
+name: build
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: true
+      - name: Theorem statements and axioms
+        run: lake env lean IDT/CheckFinal.lean
+      - name: No sorry / admit / native_decide / axiom
+        run: "! grep -nE '\\bsorry\\b|\\badmit\\b|native_decide|^axiom ' IDT/*.lean"

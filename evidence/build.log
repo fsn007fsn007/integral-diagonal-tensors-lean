@@ -1,0 +1,1382 @@
+⚠ [18479/18501] Built IDT.Basic (2.2s)
+warning: IDT/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: IDT/Basic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Basic.lean:44:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Basic.lean:93:6: `simp at hk ⊢` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:93:6: Try this:
+  [apply] simp only [Nat.cast_ofNat, Nat.succ_eq_add_one, Nat.reduceAdd, Fin.mk_one, Fin.isValue, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one] at hk ⊢
+info: IDT/Basic.lean:94:6: `exact dvd_trans hk (by decide)`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 93!
+warning: IDT/Basic.lean:93:6: `simp at hk ⊢` is a flexible tactic modifying `hk`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:93:6: Try this:
+  [apply] simp only [Nat.cast_ofNat, Nat.succ_eq_add_one, Nat.reduceAdd, Fin.mk_one, Fin.isValue, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one] at hk ⊢
+info: IDT/Basic.lean:94:6: `exact dvd_trans hk (by decide)`
+uses `hk`, which was modified by the flexible tactic `simp` on line 93!
+warning: IDT/Basic.lean:101:8: `simp at hk ⊢` is a flexible tactic modifying `hk`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:101:8: Try this:
+  [apply] simp only [Nat.cast_ofNat, Nat.succ_eq_add_one, Nat.reduceAdd, Fin.mk_one, Fin.isValue, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one] at hk ⊢
+info: IDT/Basic.lean:102:8: `exact dvd_trans hk (by decide)`
+uses `hk`, which was modified by the flexible tactic `simp` on line 101!
+warning: IDT/Basic.lean:101:8: `simp at hk ⊢` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:101:8: Try this:
+  [apply] simp only [Nat.cast_ofNat, Nat.succ_eq_add_one, Nat.reduceAdd, Fin.mk_one, Fin.isValue, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one] at hk ⊢
+info: IDT/Basic.lean:102:8: `exact dvd_trans hk (by decide)`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 101!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:127:2: `set P := a * dd - b * c with hPdef`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:127:2: `set P := a * dd - b * c with hPdef`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:127:2: `set P := a * dd - b * c with hPdef`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:127:2: `set P := a * dd - b * c with hPdef`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:127:2: `set P := a * dd - b * c with hPdef`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:127:2: `set P := a * dd - b * c with hPdef`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:128:2: `have h1 : 6 * P * (A 1 0 0 * A 2 0 0) = 3 * dd := by linear_combination 3 * dd * e000 - 3 * b * e100`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:128:2: `have h1 : 6 * P * (A 1 0 0 * A 2 0 0) = 3 * dd := by linear_combination 3 * dd * e000 - 3 * b * e100`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:128:2: `have h1 : 6 * P * (A 1 0 0 * A 2 0 0) = 3 * dd := by linear_combination 3 * dd * e000 - 3 * b * e100`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:128:2: `have h1 : 6 * P * (A 1 0 0 * A 2 0 0) = 3 * dd := by linear_combination 3 * dd * e000 - 3 * b * e100`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:128:2: `have h1 : 6 * P * (A 1 0 0 * A 2 0 0) = 3 * dd := by linear_combination 3 * dd * e000 - 3 * b * e100`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:128:2: `have h1 : 6 * P * (A 1 0 0 * A 2 0 0) = 3 * dd := by linear_combination 3 * dd * e000 - 3 * b * e100`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:129:2: `have h2 : 6 * P * (A 1 1 0 * A 2 1 0) = -18 * b := by linear_combination 3 * dd * e011 - 3 * b * e111`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:129:2: `have h2 : 6 * P * (A 1 1 0 * A 2 1 0) = -18 * b := by linear_combination 3 * dd * e011 - 3 * b * e111`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:129:2: `have h2 : 6 * P * (A 1 1 0 * A 2 1 0) = -18 * b := by linear_combination 3 * dd * e011 - 3 * b * e111`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:129:2: `have h2 : 6 * P * (A 1 1 0 * A 2 1 0) = -18 * b := by linear_combination 3 * dd * e011 - 3 * b * e111`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:129:2: `have h2 : 6 * P * (A 1 1 0 * A 2 1 0) = -18 * b := by linear_combination 3 * dd * e011 - 3 * b * e111`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:129:2: `have h2 : 6 * P * (A 1 1 0 * A 2 1 0) = -18 * b := by linear_combination 3 * dd * e011 - 3 * b * e111`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:130:2: `have h3 : 6 * P * (A 1 0 0 * A 2 1 0) = 0 := by linear_combination 3 * dd * e001 - 3 * b * e101`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:130:2: `have h3 : 6 * P * (A 1 0 0 * A 2 1 0) = 0 := by linear_combination 3 * dd * e001 - 3 * b * e101`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:130:2: `have h3 : 6 * P * (A 1 0 0 * A 2 1 0) = 0 := by linear_combination 3 * dd * e001 - 3 * b * e101`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:130:2: `have h3 : 6 * P * (A 1 0 0 * A 2 1 0) = 0 := by linear_combination 3 * dd * e001 - 3 * b * e101`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:130:2: `have h3 : 6 * P * (A 1 0 0 * A 2 1 0) = 0 := by linear_combination 3 * dd * e001 - 3 * b * e101`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:130:2: `have h3 : 6 * P * (A 1 0 0 * A 2 1 0) = 0 := by linear_combination 3 * dd * e001 - 3 * b * e101`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:131:2: `have g1 : 6 * P * (A 1 0 1 * A 2 0 1) = -2 * c := by linear_combination 2 * a * e100 - 2 * c * e000`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:131:2: `have g1 : 6 * P * (A 1 0 1 * A 2 0 1) = -2 * c := by linear_combination 2 * a * e100 - 2 * c * e000`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:131:2: `have g1 : 6 * P * (A 1 0 1 * A 2 0 1) = -2 * c := by linear_combination 2 * a * e100 - 2 * c * e000`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:131:2: `have g1 : 6 * P * (A 1 0 1 * A 2 0 1) = -2 * c := by linear_combination 2 * a * e100 - 2 * c * e000`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:131:2: `have g1 : 6 * P * (A 1 0 1 * A 2 0 1) = -2 * c := by linear_combination 2 * a * e100 - 2 * c * e000`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:131:2: `have g1 : 6 * P * (A 1 0 1 * A 2 0 1) = -2 * c := by linear_combination 2 * a * e100 - 2 * c * e000`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:132:2: `have g2 : 6 * P * (A 1 1 1 * A 2 1 1) = 12 * a := by linear_combination 2 * a * e111 - 2 * c * e011`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:132:2: `have g2 : 6 * P * (A 1 1 1 * A 2 1 1) = 12 * a := by linear_combination 2 * a * e111 - 2 * c * e011`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:132:2: `have g2 : 6 * P * (A 1 1 1 * A 2 1 1) = 12 * a := by linear_combination 2 * a * e111 - 2 * c * e011`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:132:2: `have g2 : 6 * P * (A 1 1 1 * A 2 1 1) = 12 * a := by linear_combination 2 * a * e111 - 2 * c * e011`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:132:2: `have g2 : 6 * P * (A 1 1 1 * A 2 1 1) = 12 * a := by linear_combination 2 * a * e111 - 2 * c * e011`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:132:2: `have g2 : 6 * P * (A 1 1 1 * A 2 1 1) = 12 * a := by linear_combination 2 * a * e111 - 2 * c * e011`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:133:2: `have g3 : 6 * P * (A 1 0 1 * A 2 1 1) = 0 := by linear_combination 2 * a * e101 - 2 * c * e001`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:133:2: `have g3 : 6 * P * (A 1 0 1 * A 2 1 1) = 0 := by linear_combination 2 * a * e101 - 2 * c * e001`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:133:2: `have g3 : 6 * P * (A 1 0 1 * A 2 1 1) = 0 := by linear_combination 2 * a * e101 - 2 * c * e001`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:133:2: `have g3 : 6 * P * (A 1 0 1 * A 2 1 1) = 0 := by linear_combination 2 * a * e101 - 2 * c * e001`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:133:2: `have g3 : 6 * P * (A 1 0 1 * A 2 1 1) = 0 := by linear_combination 2 * a * e101 - 2 * c * e001`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:133:2: `have g3 : 6 * P * (A 1 0 1 * A 2 1 1) = 0 := by linear_combination 2 * a * e101 - 2 * c * e001`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:135:2: `have hbd : 54 * (b * dd) = 0 := by
+  linear_combination (6 * P * (A 1 1 0 * A 2 1 0)) * h1 + 3 * dd * h2 - (6 * P * (A 1 1 0 * A 2 0 0)) * h3`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:135:2: `have hbd : 54 * (b * dd) = 0 := by
+  linear_combination (6 * P * (A 1 1 0 * A 2 1 0)) * h1 + 3 * dd * h2 - (6 * P * (A 1 1 0 * A 2 0 0)) * h3`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:135:2: `have hbd : 54 * (b * dd) = 0 := by
+  linear_combination (6 * P * (A 1 1 0 * A 2 1 0)) * h1 + 3 * dd * h2 - (6 * P * (A 1 1 0 * A 2 0 0)) * h3`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:135:2: `have hbd : 54 * (b * dd) = 0 := by
+  linear_combination (6 * P * (A 1 1 0 * A 2 1 0)) * h1 + 3 * dd * h2 - (6 * P * (A 1 1 0 * A 2 0 0)) * h3`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:135:2: `have hbd : 54 * (b * dd) = 0 := by
+  linear_combination (6 * P * (A 1 1 0 * A 2 1 0)) * h1 + 3 * dd * h2 - (6 * P * (A 1 1 0 * A 2 0 0)) * h3`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:135:2: `have hbd : 54 * (b * dd) = 0 := by
+  linear_combination (6 * P * (A 1 1 0 * A 2 1 0)) * h1 + 3 * dd * h2 - (6 * P * (A 1 1 0 * A 2 0 0)) * h3`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:138:2: `have hac : 24 * (a * c) = 0 := by
+  linear_combination (6 * P * (A 1 1 1 * A 2 1 1)) * g1 - 2 * c * g2 - (6 * P * (A 1 1 1 * A 2 0 1)) * g3`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:138:2: `have hac : 24 * (a * c) = 0 := by
+  linear_combination (6 * P * (A 1 1 1 * A 2 1 1)) * g1 - 2 * c * g2 - (6 * P * (A 1 1 1 * A 2 0 1)) * g3`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:138:2: `have hac : 24 * (a * c) = 0 := by
+  linear_combination (6 * P * (A 1 1 1 * A 2 1 1)) * g1 - 2 * c * g2 - (6 * P * (A 1 1 1 * A 2 0 1)) * g3`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:138:2: `have hac : 24 * (a * c) = 0 := by
+  linear_combination (6 * P * (A 1 1 1 * A 2 1 1)) * g1 - 2 * c * g2 - (6 * P * (A 1 1 1 * A 2 0 1)) * g3`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:138:2: `have hac : 24 * (a * c) = 0 := by
+  linear_combination (6 * P * (A 1 1 1 * A 2 1 1)) * g1 - 2 * c * g2 - (6 * P * (A 1 1 1 * A 2 0 1)) * g3`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:138:2: `have hac : 24 * (a * c) = 0 := by
+  linear_combination (6 * P * (A 1 1 1 * A 2 1 1)) * g1 - 2 * c * g2 - (6 * P * (A 1 1 1 * A 2 0 1)) * g3`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:141:2: `have hbd' : b * dd = 0 := by linarith`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:141:2: `have hbd' : b * dd = 0 := by linarith`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:141:2: `have hbd' : b * dd = 0 := by linarith`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:141:2: `have hbd' : b * dd = 0 := by linarith`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:141:2: `have hbd' : b * dd = 0 := by linarith`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:141:2: `have hbd' : b * dd = 0 := by linarith`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:142:2: `have hac' : a * c = 0 := by linarith`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:142:2: `have hac' : a * c = 0 := by linarith`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:142:2: `have hac' : a * c = 0 := by linarith`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:142:2: `have hac' : a * c = 0 := by linarith`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:142:2: `have hac' : a * c = 0 := by linarith`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:142:2: `have hac' : a * c = 0 := by linarith`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:147:4: `rw [ha0, hb0] at e000`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:151:6: `rw [hb0] at e000`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:152:6: `generalize a * A 1 0 0 * A 2 0 0 = z at e000`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:152:6: `generalize a * A 1 0 0 * A 2 0 0 = z at e000`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:152:6: `generalize a * A 1 0 0 * A 2 0 0 = z at e000`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:152:6: `generalize a * A 1 0 0 * A 2 0 0 = z at e000`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:152:6: `generalize a * A 1 0 0 * A 2 0 0 = z at e000`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:152:6: `generalize a * A 1 0 0 * A 2 0 0 = z at e000`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:157:6: `rw [ha0] at e000`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e111`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:158:6: `generalize b * A 1 0 1 * A 2 0 1 = z at e000`
+uses `e111`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e101`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:158:6: `generalize b * A 1 0 1 * A 2 0 1 = z at e000`
+uses `e101`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e001`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:158:6: `generalize b * A 1 0 1 * A 2 0 1 = z at e000`
+uses `e001`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e100`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:158:6: `generalize b * A 1 0 1 * A 2 0 1 = z at e000`
+uses `e100`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e000`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:158:6: `generalize b * A 1 0 1 * A 2 0 1 = z at e000`
+uses `e000`, which was modified by the flexible tactic `simp` on line 123!
+warning: IDT/Basic.lean:123:2: `simp [diagT, Fin.sum_univ_two, Fin.prod_univ_three, funext_iff, Fin.forall_fin_succ]
+    at e000 e011 e001 e100 e111 e101
+  -- notation: rows of the first leg are (a,b) and (c,dd); P = a*dd - b*c` is a flexible tactic modifying `e011`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Basic.lean:158:6: `generalize b * A 1 0 1 * A 2 0 1 = z at e000`
+uses `e011`, which was modified by the flexible tactic `simp` on line 123!
+⚠ [18481/18501] Built IDT.Necessity (2.1s)
+warning: IDT/Necessity.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Necessity.lean:56:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: IDT/Necessity.lean:72:6: `simp [flatIdx] at h0 h1` is a flexible tactic modifying `h0`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Necessity.lean:73:6: `exact ⟨h0, h1⟩`
+uses `h0`, which was modified by the flexible tactic `simp` on line 72!
+warning: IDT/Necessity.lean:72:6: `simp [flatIdx] at h0 h1` is a flexible tactic modifying `h1`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Necessity.lean:73:6: `exact ⟨h0, h1⟩`
+uses `h1`, which was modified by the flexible tactic `simp` on line 72!
+warning: IDT/Necessity.lean:138:41: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:138:52: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:138:56: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:139:41: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:139:45: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:140:75: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:140:93: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:141:76: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:145:27: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:145:37: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:146:14: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:146:18: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:147:40: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:147:51: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:147:55: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:147:63: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:147:67: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:149:58: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:149:69: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:149:73: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:149:81: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:149:85: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:150:42: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:151:42: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:151:46: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:154:64: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:157:32: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:157:73: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:158:11: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:158:17: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:158:28: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:162:33: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:163:15: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Necessity.lean:163:21: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+⚠ [18483/18501] Built IDT.Lift (2.2s)
+warning: IDT/Lift.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Lift.lean:50:52: `simp [v] at hxy` is a flexible tactic modifying `hxy`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Lift.lean:50:52: Try this:
+  [apply] simp only [Sum.inl.injEq] at hxy
+info: IDT/Lift.lean:51:6: `rw [hS hxy]`
+uses `hxy`, which was modified by the flexible tactic `simp` on line 50!
+warning: IDT/Lift.lean:50:52: `simp [v] at hxy` is a flexible tactic modifying `hxy`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Lift.lean:50:52: Try this:
+  [apply] simp only [reduceCtorEq] at hxy
+info: IDT/Lift.lean:53:6: `exact absurd hxy (hST _ _)`
+uses `hxy`, which was modified by the flexible tactic `simp` on line 50!
+warning: IDT/Lift.lean:50:52: `simp [v] at hxy` is a flexible tactic modifying `hxy`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: IDT/Lift.lean:50:52: Try this:
+  [apply] simp only [Sum.inr.injEq] at hxy
+info: IDT/Lift.lean:54:6: `rw [hT hxy]`
+uses `hxy`, which was modified by the flexible tactic `simp` on line 50!
+⚠ [18485/18501] Built IDT.Witness (2.3s)
+warning: IDT/Witness.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Witness.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:20:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:24:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Witness.lean:25:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: IDT/Witness.lean:48:0: 'IDT.Witness.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18487/18501] Built IDT.Sharp (2.5s)
+warning: IDT/Sharp.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Sharp.lean:253:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: IDT/Sharp.lean:236:55: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Sharp.lean:241:50: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Sharp.lean:254:49: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+⚠ [18489/18501] Built IDT.Local (1.8s)
+warning: IDT/Local.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Local.lean:23:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: IDT/Local.lean:127:47: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+⚠ [18491/18501] Built IDT.Glue (2.3s)
+warning: IDT/Glue.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Glue.lean:125:38: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Glue.lean:125:49: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+⚠ [18493/18501] Built IDT.Templates (4.9s)
+warning: IDT/Templates.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Templates.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:54:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:148:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:163:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:169:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:186:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:189:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:234:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:249:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:307:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:313:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:315:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:351:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:389:52: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: IDT/Templates.lean:389:87: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: IDT/Templates.lean:414:52: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: IDT/Templates.lean:414:87: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: IDT/Templates.lean:357:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:435:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:389:28: Unused tactic linter: `contradiction` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: IDT/Templates.lean:389:52: Unused tactic linter: `(simp only [F]; push_cast; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: IDT/Templates.lean:389:87: Unused tactic linter: `simp_all` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: IDT/Templates.lean:414:52: Unused tactic linter: `(simp only [F]; push_cast; ring)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: IDT/Templates.lean:414:87: Unused tactic linter: `simp_all` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: IDT/Templates.lean:458:0: automatically included section variable(s) unused in theorem `IDT.Layout.Bd_tau`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: IDT/Templates.lean:463:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:515:22: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_sub_distrib, Finset.sum_neg_distrib, ← Finset.mul_sum, Finset.sum_boole,
+    Finset.sum_const] at S1 S2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: IDT/Templates.lean:530:61: This simp argument is unused:
+  not_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: IDT/Templates.lean:477:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:499:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:528:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:552:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:559:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:639:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:660:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:752:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: IDT/Templates.lean:822:16: The following tactic starts with 2 goals and ends with 2 goals, 1 of which is not operated on.
+  have := hv 0
+Please focus on the current goal, for instance using `·` (typed as "\.").
+
+Note: This linter can be disabled with `set_option linter.style.multiGoal false`
+warning: IDT/Templates.lean:826:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:947:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:1060:22: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1061:25: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1061:52: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1065:27: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1065:45: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1065:65: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1072:53: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1078:45: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1080:18: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1084:45: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1086:18: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1098:29: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1098:66: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1117:29: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1123:29: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1126:28: Numeric projections are disallowed.
+
+  [apply] Instead, use `.property`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1132:29: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1135:48: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1151:31: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1171:31: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1189:41: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1194:35: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1197:24: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1208:81: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1213:95: Numeric projections are disallowed.
+
+  [apply] Instead, use `.val`.
+
+To allow numeric projections for all terms of type `Subtype`, add `@[allow_numeric_proj]` at the declaration site of `Subtype`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Templates.lean:1197:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:1213:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:1242:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: IDT/Templates.lean:1257:49: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18495/18501] Built IDT.Main (1.5s)
+warning: IDT/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18497/18501] Built IDT.Extend (1.7s)
+warning: IDT/Extend.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: IDT/Extend.lean:189:58: Numeric projections are disallowed.
+
+  [apply] Instead, use `.isLt`.
+
+To allow numeric projections for all terms of type `Fin`, add `@[allow_numeric_proj]` at the declaration site of `Fin`.
+
+Note: This linter can be disabled with `set_option linter.style.numericProjections false`
+warning: IDT/Extend.lean:268:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: IDT/Extend.lean:275:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+✔ [18499/18501] Built IDT (1.4s)
+Build completed successfully (18501 jobs).
+
+real	0m13.886s
+user	0m29.741s
+sys	0m12.463s
